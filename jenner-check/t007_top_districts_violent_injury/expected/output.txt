@@ -1,0 +1,16 @@
+                        Districts with highest injury related expulsions between 2015-2017 in CA
+                                           Listed by district and school code
+
+  Obs  Violent_Incident_Injury  District_code  School_code
+    1                       14          62166      6012345
+    2                       11          61123      6023456
+    3                        9          60456      6034567
+    4                        7          62166      6045678
+    5                        5          59321      6056789
+    6                        3          58765      6067890
+    7                        2          60456      6078901
+
+
+The top three districts are missing district and school codes and consequently cannot be identified.
+The district that can be identified with the highest expulsion rate is district 62166
+Further analysis and data cleaning needs to be completed to properly answer the research question.

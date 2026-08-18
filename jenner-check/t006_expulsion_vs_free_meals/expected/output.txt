@@ -1,0 +1,18 @@
+                    Research Question: Does Reduced Meals program help in controlling the expulsion?
+Rationale: This can help in identifying if student benefits, encourage students to grow up with good behaivours controlling the expulsion scenarios.
+
+
+Analysis clearly proves that Expulsion cases seems to be decrease with signigicant offering of the Free Meal programs
+Given this relationship, further analysis should be done with more data and if proved, schools should look at adopting Reduced Meals program.
+                    Research Question: Does Reduced Meals program help in controlling the expulsion?
+Rationale: This can help in identifying if student benefits, encourage students to grow up with good behaivours controlling the expulsion scenarios.
+
+Unduplicated_Total_Expulsion  free_meal_count
+----------------------------  ---------------
+                           0               60
+                           1              215
+                           2              290
+                           3              390
+
+Analysis clearly proves that Expulsion cases seems to be decrease with signigicant offering of the Free Meal programs
+Given this relationship, further analysis should be done with more data and if proved, schools should look at adopting Reduced Meals program.

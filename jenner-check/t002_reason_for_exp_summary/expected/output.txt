@@ -1,0 +1,22 @@
+                             Research Question: What is the most likely cause of expulsion?
+                        Rationale: This would help identify which behaviors are most problematic
+                   "and could help school administration and counselors target more at risk students.
+
+
+Based on the output above, illicit drug use was the most common cause of expulsion.
+                             Research Question: What is the most likely cause of expulsion?
+                        Rationale: This would help identify which behaviors are most problematic
+                   "and could help school administration and counselors target more at risk students.
+
+
+  Obs                      _NAME_  TOTAL
+-----  --------------------------  -----
+    1  Defiance_Expulsions            31
+    2  Violent_incident_injury        42
+    3  Violent_Incident_no_injury     15
+    4  Weapons_Possession             11
+    5  Illicit_Drug_Related           79
+    6  other                          18
+
+
+Based on the output above, illicit drug use was the most common cause of expulsion.

@@ -1,0 +1,17 @@
+                           Research Question: Which schools have the highest expulsion rates?
+      Rationale: This would allow policy makers to target specific schools in trying to alleviate expulsion rates.
+
+
+  Obs                 School_Name  County_Name  School_Code  Expulsions
+-----  --------------------------  -----------  -----------  ----------
+    1  Las Plumas High             Butte            6012345          41
+    2  Pershing Continuation High  Butte            6023456          33
+    3  Lemoore High                Kings            6034567          29
+    4  Oroville High               Butte            6045678          27
+    5  Liberty Middle              Kings            6056789          22
+
+... 2 more observations (showing 5 of 7)
+
+
+Las Plumas High School has the highest number of expulsions in the state of California
+Las Plumas High School is located in Oroville and has a student body of about 1,100

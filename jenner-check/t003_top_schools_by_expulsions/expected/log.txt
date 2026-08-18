@@ -1,0 +1,17 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA total_exp
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote total_exp (7 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: Which schools have the highest expulsion rates?.
+NOTE: Option TITLE2 changed to Rationale: This would allow policy makers to target specific schools in trying to alleviate expulsion rates..
+NOTE: Option FOOTNOTE1 changed to Las Plumas High School has the highest number of expulsions in the state of California.
+NOTE: Option FOOTNOTE2 changed to Las Plumas High School is located in Oroville and has a student body of about 1,100.
+NOTE: PROC PRINT data=total_exp
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables

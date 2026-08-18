@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_expulsion_reasons_by_year",
+  "source_file": "STAT6250-01_w18-team-2_project2_data_analysis_by_AK.sas",
+  "source_blob_sha": "a79eb4a28db679494f305155892b8269563846e4",
+  "source_commit": "00b6b5a99c6bedfeb3acfdb5df97befcb2c5e802",
+  "notes": "First research question in the AK analysis file: PROC SQL sums six character-typed expulsion-reason columns (via input(...,8.)) from Aggregate_Level='T' rows, then PROC TRANSPOSE pivots to one row per reason. The autoexec.sas supplies a 4-row inline-DATALINES stand-in for exp_analytic_file_ak with the same character-valued columns. The original PROC GCHART bar chart (a rendered image) was swapped for a PROC PRINT of the same transposed totals so the bundle's result is an observable text listing; the SQL aggregation and transpose logic are unmodified."
+}

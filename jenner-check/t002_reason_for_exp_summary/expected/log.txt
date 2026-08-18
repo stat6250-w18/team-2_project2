@@ -1,0 +1,25 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA reason_for_exp
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote reason_for_exp (4 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: What is the most likely cause of expulsion?.
+NOTE: Option TITLE2 changed to Rationale: This would help identify which behaviors are most problematic.
+NOTE: Option TITLE3 changed to "and could help school administration and counselors target more at risk students..
+NOTE: Option FOOTNOTE1 changed to Based on the output above, illicit drug use was the most common cause of expulsion..
+NOTE: PROC SQL 
+
+NOTE: Table Total_reasons_for_exp created.
+NOTE: PROC SQL statement used.
+NOTE: PROC TRANSPOSE data=Total_reasons_for_exp
+
+NOTE: Created 6 rows.
+NOTE: Output written to /tmp/work/r_d51b717168b14d468b67e212563a9bca/work/eab09533-5478-4da7-a02f-7e2721b669c2/total_reasons_for_exp.avro.
+NOTE: PROC PRINT data=Total_reasons_for_exp
+
+NOTE: PROC PRINT completed: 6 observations printed, 2 variables

@@ -1,0 +1,25 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA exp_analytic_file_ak
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote exp_analytic_file_ak (4 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question : What are the factors contributing to expulsion?.
+NOTE: Option TITLE2 changed to Rationale:This would help in focusing more on those factors and help in overcoming expulsion..
+NOTE: Option FOOTNOTE1 changed to Analysis shows that Expulsion rate is higher for Drug related incidents..
+NOTE: Option FOOTNOTE2 changed to It is followed by Violent behaviours..
+NOTE: PROC SQL 
+
+NOTE: Table Expulsion_Reasons created.
+NOTE: PROC SQL statement used.
+NOTE: PROC TRANSPOSE data=Expulsion_Reasons
+
+NOTE: Created 6 rows.
+NOTE: Output written to /tmp/work/r_08c0e4558d3c4c729363cf4943d1901c/work/71fdc6c5-f2fe-4062-821b-0f53820529de/expulsion_reasons.avro.
+NOTE: PROC PRINT data=Expulsion_Reasons
+
+NOTE: PROC PRINT completed: 6 observations printed, 2 variables

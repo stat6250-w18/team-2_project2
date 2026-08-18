@@ -1,0 +1,18 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA sortedAA
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote sortedAA (7 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: What are the top three districts that have experienced the most expulsions due to violent incidents with injury from 2015 to 2017?.
+NOTE: Option TITLE2 changed to Rationale: This could help us identify which districts have the most expulsions with violence and consequently consider the appropriate outreach program using datasets EXP1516 and EXP1617..
+NOTE: Option FOOTNOTE1 changed to The top three districts are missing district and school codes and consequently cannot be identified..
+NOTE: Option FOOTNOTE2 changed to The district that can be identified with the highest expulsion rate is district 62166.
+NOTE: Option FOOTNOTE3 changed to Further analysis and data cleaning needs to be completed to properly answer the research question..
+NOTE: PROC PRINT data=sortedAA
+
+NOTE: PROC PRINT completed: 7 observations printed, 3 variables

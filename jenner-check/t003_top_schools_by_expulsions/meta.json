@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_top_schools_by_expulsions",
+  "source_file": "STAT6250-01_w18-team-2_project2_data_analysis_by_LC.sas",
+  "source_blob_sha": "b8e2f5dbc4711a2f740ff758e3cb2c8e6ea98281",
+  "source_commit": "00b6b5a99c6bedfeb3acfdb5df97befcb2c5e802",
+  "notes": "Third research question in the LC analysis file: PROC PRINT of the top 5 rows of total_exp, sorted descending by Expulsions in the repo's own data_preparation.sas. The autoexec.sas supplies a 7-row, pre-sorted inline-DATALINES stand-in for total_exp (School_Name, School_Code, County_Name, Expulsions) so the PROC PRINT step runs standalone; the repo's own footnote calling out Las Plumas High as #1 is preserved verbatim and matches the mock data's top row."
+}

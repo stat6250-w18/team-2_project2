@@ -1,0 +1,14 @@
+                                           Duplicate rows removed by NODUPKEY
+
+  Obs  VAR9  County_Code  District_Code  School_Code  VAR22
+    1  Y               1          59321      6012345      0
+
+                                             Merged exp_frpm_analytic_file
+
+  Obs  County_Code  District_Code  School_Code  Charter  Free_Meal_Count
+    1            1          59321      6012345  Y                    210
+    2            1          59321      6023456  N                    180
+    3            2          60456      6034567  N                     95
+    4            2          60456      6045678  Y                    120
+    5            3          62166      6056789  N                     60
+
