@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_expulsion_vs_free_meals",
+  "source_file": "STAT6250-01_w18-team-2_project2_data_analysis_by_AK.sas",
+  "source_blob_sha": "a79eb4a28db679494f305155892b8269563846e4",
+  "source_commit": "00b6b5a99c6bedfeb3acfdb5df97befcb2c5e802",
+  "notes": "Third research question in the AK analysis file: PROC SQL groups Exp_frpm_analytic_file by Unduplicated_Total_Expulsion and sums Free_Meal_Count, then a second PROC SQL selects the result. The autoexec.sas supplies a 7-row inline-DATALINES stand-in for Exp_frpm_analytic_file (normally built by merging the FRPM and expulsion workbooks on the county/district/school composite key) so both PROC SQL steps run unmodified."
+}

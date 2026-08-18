@@ -1,0 +1,19 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA total_exp
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote total_exp (7 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: What are the top five schools that have experienced the most expulsion from 2015 to 2017?.
+NOTE: Option TITLE2 changed to Rationale: This would help us continue on from our previous research question and identify exactly which schools have the highest expulsion using datasets Exp1516 and Exp1617..
+NOTE: Option FOOTNOTE1 changed to The top five schools are Las Plumas High, Pershing Continuation High, Lemoore High, Oroville High, Liberty Middle..
+NOTE: Option FOOTNOTE2 changed to County name is also listed to identify if schools with highest expulsion rates are from the same county.
+NOTE: Option FOOTNOTE3 changed to This suggests Butte and Kings County need more outreach programs to decrease expulsion rate..
+NOTE: Option FOOTNOTE4 changed to The number of expulsion rates may be much higher in other schools hence this does not account for missing or unreported data.
+NOTE: PROC PRINT data=total_exp
+
+NOTE: PROC PRINT completed: 7 observations printed, 2 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t010_data_prep_sort_merge",
+  "source_file": "STAT6250-01_w18-team-2_project2_data_preparation.sas",
+  "source_blob_sha": "07e7ba06e0937cb373e88904403aa19416835b48",
+  "source_commit": "00b6b5a99c6bedfeb3acfdb5df97befcb2c5e802",
+  "notes": "Exercises the data-preparation script's own PROC SORT NODUPKEY/DUPOUT + composite-key DATA MERGE logic directly (the part every analysis file depends on via %include), rather than just a downstream PROC step. The autoexec.sas supplies EXP1617_raw / FRM1617_raw with the same raw PROC-IMPORT-style column names (VAR9, VAR19, VAR22) used in the repo, including one deliberate duplicate composite key to exercise NODUPKEY/DUPOUT the way the repo's own comment describes ('sort and check raw datasets for duplicates'). The EXP1516_raw vertical-stack half of data_preparation.sas is omitted here since it is exercised indirectly by the exp_analytic_file-derived bundles; this bundle isolates the horizontal FRPM/EXP merge path, unmodified from the repo's own PROC SORT and DATA MERGE statements."
+}

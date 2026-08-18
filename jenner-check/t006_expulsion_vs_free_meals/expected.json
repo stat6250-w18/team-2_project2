@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-18T21:51:15Z",
+  "_captured_run_id": "r_dcf30c0df8dd4995aca66fb46aa668b2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table Expulsion_Free_Meals created."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

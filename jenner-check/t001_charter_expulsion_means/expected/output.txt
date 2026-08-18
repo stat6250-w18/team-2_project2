@@ -1,0 +1,17 @@
+             Research Question: Do charter schools have higher expulsion rates than regular public schools?
+Rationale: This would help identify which type of school has higher expulsion rates and could help policy makers better allocate funds.
+
+                                                  The MEANS Procedure
+
+                                             Analysis Variable : exprate
+
+                                                          N
+                                             Charter    Obs           Mean
+                                             -----------------------------
+                                             N            6      1.1333333
+                                             Y            4      0.4500000
+                                             -----------------------------
+
+
+Based on this data charter schools have a lower expulsion rate than those that are not charter schools.
+This may be because charter schools have policies that differ from public schools regarding expulsions

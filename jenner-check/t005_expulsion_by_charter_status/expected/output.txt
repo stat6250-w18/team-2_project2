@@ -1,0 +1,16 @@
+                  Research Question: How does charter schools compare to public schools in expulsion?
+     Rationale:This will help in identifying which schools perform better and look at adopting any best practices.
+
+
+Initial analysis shows expulsions are significantly lesser in Charter Schools compared to Non charter schools.
+Analysis can further be drilled down to factor levels and identify best practices adopted in Charter Schools.
+                  Research Question: How does charter schools compare to public schools in expulsion?
+     Rationale:This will help in identifying which schools perform better and look at adopting any best practices.
+
+Charter_School  expulsion_rate
+--------------  --------------
+N                          4.7
+Y                          1.3
+
+Initial analysis shows expulsions are significantly lesser in Charter Schools compared to Non charter schools.
+Analysis can further be drilled down to factor levels and identify best practices adopted in Charter Schools.

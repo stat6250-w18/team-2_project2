@@ -1,0 +1,18 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Drug_Sorted_AA
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote Drug_Sorted_AA (7 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: What are the top ten counties had the highest drug related expulsions?.
+NOTE: Option TITLE2 changed to Rationale: By using dataset EXP1516 and EXP1617 we can identify which counties are having the highest drug related problems and if law enforcement should get involved..
+NOTE: Option FOOTNOTE1 changed to The County with the highest expulsion due to drugs is missing County Name therefore cannot be identified..
+NOTE: Option FOOTNOTE2 changed to The most problematic counties are located in Southern California..
+NOTE: Option FOOTNOTE3 changed to This suggests drugs are being traded near this region and further investigation with law enforcement should be made to elimate drug abuse..
+NOTE: PROC PRINT data=Drug_Sorted_AA
+
+NOTE: PROC PRINT completed: 7 observations printed, 2 variables

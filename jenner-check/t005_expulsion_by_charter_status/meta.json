@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_expulsion_by_charter_status",
+  "source_file": "STAT6250-01_w18-team-2_project2_data_analysis_by_AK.sas",
+  "source_blob_sha": "a79eb4a28db679494f305155892b8269563846e4",
+  "source_commit": "00b6b5a99c6bedfeb3acfdb5df97befcb2c5e802",
+  "notes": "Second research question in the AK analysis file: PROC SQL groups Aggregate_Level='S' rows by Charter_School and sums the character-typed Expulsion_Rate (via input(...,8.)), then a second PROC SQL selects the result. The autoexec.sas supplies a 9-row inline-DATALINES stand-in for exp_analytic_file_ak with the same columns so both PROC SQL steps run unmodified."
+}

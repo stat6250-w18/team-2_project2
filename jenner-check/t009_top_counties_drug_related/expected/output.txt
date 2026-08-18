@@ -1,0 +1,15 @@
+                Top counties in CA with the highest number of drug related expulsions between 2015-2017
+
+County_name  Illicit_Drug_Rel  District_code
+Los Angeles                19          59321
+San Diego                  16          58765
+Butte                      14          62166
+Fresno                     11          60456
+Kern                        9          61123
+Los Angeles                 7          59321
+San Diego                   5          58765
+
+
+The County with the highest expulsion due to drugs is missing County Name therefore cannot be identified.
+The most problematic counties are located in Southern California.
+This suggests drugs are being traded near this region and further investigation with law enforcement should be made to elimate drug abuse.

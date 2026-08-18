@@ -1,0 +1,22 @@
+                          Research Question : What are the factors contributing to expulsion?
+             Rationale:This would help in focusing more on those factors and help in overcoming expulsion.
+
+
+Analysis shows that Expulsion rate is higher for Drug related incidents.
+It is followed by Violent behaviours.
+                          Research Question : What are the factors contributing to expulsion?
+             Rationale:This would help in focusing more on those factors and help in overcoming expulsion.
+
+
+  Obs             Expulsion Reason  Number of Expulsions
+-----  ---------------------------  --------------------
+    1  Expulsion_Violent_Injury                       32
+    2  Expulsion_Violent_No_Injury                    11
+    3  Expulsion_Weapons                               9
+    4  Expulsion_Drug_Related                         54
+    5  Expulsion_Defiance                             19
+    6  Expulsion_Other_Reasons                        13
+
+
+Analysis shows that Expulsion rate is higher for Drug related incidents.
+It is followed by Violent behaviours.

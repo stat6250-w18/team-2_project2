@@ -1,0 +1,16 @@
+                          Top schools with the highest number of expulsions between 2015-2017
+
+               School_Name  Expulsions  County_Name
+Las Plumas High                     41  Butte
+Pershing Continuation High          33  Butte
+Lemoore High                        29  Kings
+Oroville High                       27  Butte
+Liberty Middle                      22  Kings
+Central Valley High                 15  Fresno
+Riverbend Middle                     9  Fresno
+
+
+The top five schools are Las Plumas High, Pershing Continuation High, Lemoore High, Oroville High, Liberty Middle.
+County name is also listed to identify if schools with highest expulsion rates are from the same county
+This suggests Butte and Kings County need more outreach programs to decrease expulsion rate.
+The number of expulsion rates may be much higher in other schools hence this does not account for missing or unreported data

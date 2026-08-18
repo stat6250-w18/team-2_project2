@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T21:47:51Z",
+  "_captured_run_id": "r_b4479c9feb21404b92c9397c6fb8d345",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote exp_temp (10 rows, 2 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

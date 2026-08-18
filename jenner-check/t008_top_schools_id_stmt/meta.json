@@ -1,0 +1,7 @@
+{
+  "bundle": "t008_top_schools_id_stmt",
+  "source_file": "STAT6250-01_w18-team-2_project2_data_analysis_by_AA.sas",
+  "source_blob_sha": "f481c4a584ea070d0b03cb6105fc9dba604d4d6c",
+  "source_commit": "00b6b5a99c6bedfeb3acfdb5df97befcb2c5e802",
+  "notes": "Second research question in the AA analysis file: PROC PRINT of total_exp using an ID statement (School_Name as the row label instead of an Obs column) plus a VAR list, distinct rendering from the plain PROC PRINT in t003/t007. The autoexec.sas supplies the same 7-row pre-sorted stand-in for total_exp as t003; the repo's own footnote naming the top five schools by name is preserved and matches the mock data."
+}

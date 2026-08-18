@@ -1,0 +1,21 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Exp_frpm_analytic_file
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote Exp_frpm_analytic_file (7 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: Does Reduced Meals program help in controlling the expulsion?.
+NOTE: Option TITLE2 changed to Rationale: This can help in identifying if student benefits, encourage students to grow up with good behaivours controlling the expulsion scenarios..
+NOTE: Option FOOTNOTE1 changed to Analysis clearly proves that Expulsion cases seems to be decrease with signigicant offering of the Free Meal programs.
+NOTE: Option FOOTNOTE2 changed to Given this relationship, further analysis should be done with more data and if proved, schools should look at adopting Reduced Meals program..
+NOTE: PROC SQL 
+
+NOTE: Table Expulsion_Free_Meals created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
